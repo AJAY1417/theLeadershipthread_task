@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Create Your Profile</title>
+
+    <!-- Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <button class="hamburger" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="user">
+          <span class="user__name">Dr. John Doe</span>
+          <span class="chevron" aria-hidden="true">▾</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="container">
+        <div class="card">
+          <header class="card__header">
+            <h1>Create Your Profile</h1>
+          </header>
+
+          <form class="profile-form" action="#" method="get" novalidate>
+            <fieldset class="fieldset">
+              <legend>Your Name</legend>
+              <div class="grid grid-2">
+                <div class="control">
+                  <input id="firstName" name="firstName" type="text" placeholder="First Name" aria-label="First Name" />
+                </div>
+                <div class="control">
+                  <input id="lastName" name="lastName" type="text" placeholder="Last Name" aria-label="Last Name" />
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="fieldset">
+              <legend>Contact Details</legend>
+              <div class="grid grid-2">
+                <div class="control">
+                  <input id="email" name="email" type="email" placeholder="Email" aria-label="Email" />
+                </div>
+                <div class="control">
+                  <input id="mobile" name="mobile" type="tel" placeholder="Mobile No" aria-label="Mobile No" />
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="fieldset">
+              <legend>Select Primary Role</legend>
+              <div class="grid grid-2">
+                <div class="control">
+                  <label for="role" class="select-label">Role</label>
+                  <div class="select-wrap">
+                    <select id="role" name="role">
+                      <option value="" selected disabled>Specialist (Partner)</option>
+                      <option disabled>Specialist</option>
+                      <option>Owner</option>
+                      <option>Partner</option>
+                      <option>Associate</option>
+                      <option disabled>Others</option>
+                      <option>Hygienist</option>
+                      <option>Practice Success Director</option>
+                      <option>Strategic Growth Partner</option>
+                      <option>Treatment Consultant</option>
+                      <option>Custom Role</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="control">
+                  <label for="specialty" class="select-label">Specialty Type</label>
+                  <div class="select-wrap">
+                    <select id="specialty" name="specialty">
+                      <option value="" selected disabled>Select</option>
+                      <option>Periodontist</option>
+                      <option>Endodontist</option>
+                      <option>Oral Surgeon</option>
+                      <option>Prosthodontist</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+              <label class="checkbox">
+                <input type="checkbox" id="isProducer" name="isProducer" />
+                <span>Is this user a producer?</span>
+              </label>
+            </fieldset>
+
+            <fieldset class="fieldset">
+              <legend>Select Location</legend>
+              <div class="grid grid-2">
+                <div class="control">
+                  <label for="state" class="select-label">State</label>
+                  <div class="select-wrap">
+                    <select id="state" name="state">
+                      <option value="" selected disabled>Select</option>
+                      <option>Maharashtra</option>
+                      <option>Karnataka</option>
+                      <option>Gujarat</option>
+                      <option>Delhi</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="control">
+                  <label for="city" class="select-label">City</label>
+                  <div class="select-wrap">
+                    <select id="city" name="city">
+                      <option value="" selected disabled>Select</option>
+                      <option>Mumbai</option>
+                      <option>Pune</option>
+                      <option>Bengaluru</option>
+                      <option>Ahmedabad</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-ghost">Cancel</button>
+              <button type="submit" class="btn btn-primary">Submit</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
